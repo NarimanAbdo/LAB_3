@@ -1,0 +1,5 @@
+# One prompt per line. Lines starting with # are ignored.
+Explain what a token is in two sentences.
+Write a Python function that reverses a string.
+Summarize the benefits of prompt caching in three bullet points.
+ما الفرق بين الذكاء الاصطناعي وتعلم الآلة؟ أجب في جملتين.
